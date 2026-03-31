@@ -1,0 +1,41 @@
+JavaFX experimenty – návod na obsluhu
+=====================================
+Autor: [tvoje meno]
+
+Úloha 2 – BorderPane s Labelom "Ahoj"
+  Tlačidlá "Zväčši" a "Zmenši" zväčšujú resp. zmenšujú text v Labeli.
+
+Úloha 3 – Posúvanie kruhu
+  Tlačidlá "Doľava" a "Doprava" posúvajú kruh v danom smere.
+
+Úloha 4 – Obdĺžnik dúha
+  Tlačidlo "Dúha" zmení výplň obdĺžnika na gradient (červená → žltá).
+
+Úloha 5 – Farba kruhu
+  Dva ColorPickery: horný = farba obvodu, dolný = farba vnútra kruhu.
+
+Úloha 6 – Skryť / Odkryť panel
+  Zadaj meno "admin" a heslo "password", potom klikni "Skryť". BorderPane z úlohy 2 sa skryje, tlačidlo sa zmení na "Odkryť". Rovnaké údaje znova panel odkryjú.
+
+Úloha 7 – Vystreľ
+  Tlačidlo "Vystreľ" spustí animáciu strely zľava doprava.
+
+Úloha 9 – Menu Panel
+  Položky "Dúha" a "Kruh" skrývajú/odkrývajú panely z úlohy 4 a 3. "Obrázok" otvorí dialóg na výber obrázka (úloha 12). Help → Návod zobrazí tento súbor.
+
+Úloha 10 – Šírka tlačidla
+  Slider mení šírku tlačidla "Skryť" z úlohy 6. TextField zobrazuje aktuálnu šírku.
+
+Úloha 11 – SplitPane
+  Ťahaním deliacej čiary meníš pomer ľavej/pravej časti. TextField pod TextArea zobrazuje pomer.
+
+Úloha 12 – Obrázok
+  Menu Panel → Obrázok: vyber súbor obrázka, zobrazí sa v príslušnom paneli.
+
+Úloha 13 – ComboBox shapes
+  Výberom z ComboBoxu (Circle, Rectangle) sa v paneli zobrazí zvolený tvar.
+
+Úloha 14 – Okno s návodom
+  Help → Návod otvorí toto okno s obsahom súboru návod.txt.
+  Modalita (Modality.APPLICATION_MODAL): používateľ musí najprv zavrieť toto okno, než môže kliknúť do hlavného okna.
+  showAndWait(): metóda blokuje až kým sa modálne okno nezavrie; show() len zobrazí okno a hneď pokračuje.
